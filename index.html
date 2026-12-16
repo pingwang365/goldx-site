@@ -100,6 +100,9 @@ section{padding:clamp(64px,9vw,110px) 0}
 .co .top{display:flex;gap:14px;align-items:center;margin-bottom:12px}
 .mono{flex:none;width:52px;height:58px;border-radius:26px 26px 8px 8px;display:grid;place-items:center;font-family:Marcellus,serif;font-size:22px;color:#fff}
 .co h3{font-size:20px}
+.co .logo{height:64px;margin:-6px -6px 14px;border-radius:12px;background:#fff;border:1px solid #ece4d0;display:flex;align-items:center;justify-content:center;padding:10px 16px}
+.co .wm{font-family:Marcellus,serif;font-size:24px;letter-spacing:.02em}
+.co .logo img{max-width:100%;max-height:44px;object-fit:contain}
 .co .cn{font-size:14px;color:var(--mute)}
 .co .sec{display:inline-block;font-size:13px;font-weight:700;color:var(--coral);margin-bottom:6px}
 .co p{margin:0 0 16px;font-size:15px;color:var(--mute);flex:1}
@@ -118,7 +121,7 @@ section{padding:clamp(64px,9vw,110px) 0}
 .p{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
 .p .ph{height:170px;background:var(--teal);display:grid;place-items:center;position:relative}
 .p .ph::before{content:"";position:absolute;inset:0;opacity:.5;background:inherit;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M20 2 Q26 14 38 20 Q26 26 20 38 Q14 26 2 20 Q14 14 20 2Z' fill='none' stroke='%23d4a62a' stroke-opacity='.35'/%3E%3C/svg%3E")}
-.p .av{position:relative;width:104px;height:116px;border-radius:52px 52px 14px 14px;background:linear-gradient(160deg,var(--gold2),var(--gold));display:grid;place-items:center;font-family:"Noto Sans SC",sans-serif;font-size:38px;color:#2a1f05;border:3px solid #f6efdc}
+.p .av{position:relative;width:104px;height:116px;border-radius:52px 52px 14px 14px;background:linear-gradient(160deg,var(--gold2),var(--gold));display:grid;place-items:center;font-family:Marcellus,serif;font-size:34px;color:#2a1f05;border:3px solid #f6efdc}
 .p .bd{padding:22px 24px 26px}
 .p h3{font-size:26px}
 .p .en{color:var(--coral);font-weight:700;font-size:15px;margin:2px 0 12px}
@@ -280,18 +283,20 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
   </div>
   <div class="team">
    <article class="p">
-    <div class="ph"><div class="av">王</div></div>
-    <div class="bd"><h3 class="zh">王平</h3><div class="en">Ping Wang · Founding Partner</div>
+    <div class="ph"><div class="av">PW</div></div>
+    <div class="bd"><h3>Ping Wang</h3><div class="en">Founding Partner</div>
      <ul><li>15+ years in venture investment</li><li>Former Partner, KIP</li><li>20+ deals, 5+ IPOs</li><li>Software, consumer brands, online ecosystems</li><li>Investor and Interim CEO, PMAOS</li></ul>
      <a class="li" href="https://www.linkedin.com/in/pingwang365/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
    </article>
    <article class="p">
-    <div class="ph"><div class="av">章</div></div>
-    <div class="bd"><h3 class="zh">章国香</h3><div class="en">Amy Zhang · Founding Partner</div><p class="tbd">Biography coming soon.</p></div>
+    <div class="ph"><div class="av">AZ</div></div>
+    <div class="bd"><h3>Amy Zhang</h3><div class="en">Founding Partner</div>
+     <ul><li>12+ years in venture investment</li><li>TsingJue Capital</li><li>20+ deals, 3+ IPOs</li></ul></div>
    </article>
    <article class="p">
-    <div class="ph"><div class="av">方</div></div>
-    <div class="bd"><h3 class="zh">方正</h3><div class="en">Fang Zheng · Founding Partner</div><p class="tbd">Biography coming soon.</p></div>
+    <div class="ph"><div class="av">FZ</div></div>
+    <div class="bd"><h3>Fang Zheng</h3><div class="en">Founding Partner</div>
+     <ul><li>12+ years in venture investment</li><li>TsingJue Capital</li><li>20+ deals, 3+ IPOs</li></ul></div>
    </article>
   </div>
  </div>
@@ -347,16 +352,16 @@ document.getElementById('regions').innerHTML=regions.map(r=>`<div class="reg"><b
 
 const C={AI:"#0f4d4f",Software:"#1f6f8b",Consumer:"#c2553f",Travel:"#b8860b"};
 const cos=[
- {n:"Fangcang · Titan Cloud",cn:"天下房仓 / 泰坦云",s:"Travel",d:"B2B hotel supply-chain and corporate travel platform, integrated with the IT systems of leading enterprises such as State Grid, Alibaba, TikTok and China Telecom.",f:"Revenue: RMB billion-scale",u:"http://www.fangcang.com/"},
- {n:"HappyEasyGo",cn:"印鹰科技",s:"Travel",d:"Budget online travel agency for flights and hotels in South Asia, and a top distributor for AirAsia, now expanding into the Middle East.",f:"Revenue: US$100M+ scale",u:"https://www.happyeasygo.com/"},
- {n:"JiaHe Info",cn:"珈和科技",s:"AI",d:"Satellite remote sensing and AI models that monitor and forecast crop growth on farmland anywhere on Earth.",f:"Revenue: RMB 100M+ scale, profitable",u:"https://www.jhsaas.cn/"},
+ {n:"Fangcang · Titan Cloud",cn:"天下房仓 / 泰坦云",s:"Travel",d:"B2B hotel supply-chain and corporate travel platform, integrated with the IT systems of leading enterprises such as State Grid, Alibaba, TikTok and China Telecom.",f:"Revenue: RMB billion-scale",u:"http://www.fangcang.com/",l:"fangcang.png"},
+ {n:"HappyEasyGo",cn:"印鹰科技",s:"Travel",d:"Budget online travel agency for flights and hotels in South Asia, and a top distributor for AirAsia, now expanding into the Middle East.",f:"Revenue: US$100M+ scale",u:"https://www.happyeasygo.com/",l:"happyeasygo.png"},
+ {n:"JiaHe Info",cn:"珈和科技",s:"AI",d:"Satellite remote sensing and AI models that monitor and forecast crop growth on farmland anywhere on Earth.",f:"Revenue: RMB 100M+ scale, profitable",u:"https://www.jhsaas.cn/",l:"jiahe.png"},
  {n:"Kings 3D",cn:"金石三维",s:"AI",d:"Full-range additive manufacturing provider: SLA, SLM, SLS and FDM printers, materials, software and printing services. Founded in Shenzhen in 2015.",u:"https://www.kings3d.com/"},
  {n:"Ambiq Micro",cn:"",s:"AI",d:"Ultra-low-power semiconductors for battery-powered edge AI, built on its SPOT platform. Listed on the NYSE.",f:"NYSE: AMBQ",u:"https://ambiq.com/"},
- {n:"Weimob",cn:"微盟",s:"Software",d:"SaaS and precision marketing for about 2 million SMEs in China, helping merchants see immediate results from advertising.",f:"HKEX: 2013",u:"https://group.weimob.com/en/about"},
+ {n:"Weimob",cn:"微盟",s:"Software",d:"SaaS and precision marketing for about 2 million SMEs in China, helping merchants see immediate results from advertising.",f:"HKEX: 2013",u:"https://group.weimob.com/en/about",l:"weimob.png"},
  {n:"Veem",cn:"",s:"Software",d:"Global payments network that lets small businesses send and receive cross-border payments without the cost and delay of wires.",u:"https://www.veem.com/"},
  {n:"Fabao",cn:"法保网",s:"Software",d:"Online legal services platform offering lawyer Q&A and outsourced corporate legal counsel for SMEs.",u:"https://www.fabao.law/"},
  {n:"Yuki",cn:"闳之美",s:"Consumer",d:"Culture-IP and pop-IP consumer products for the young generation: licensing, co-branding and design, sold through a network of 1.5 million grocery shops.",f:"Revenue: RMB billion-scale",u:""},
- {n:"WhaleRyder",cn:"",s:"Travel",d:"Tokenized hotel booking platform for community travel, with a trading system to bid for luxury hotel rooms and balance occupancy across seasons.",u:"https://whaleryder.com/"},
+ {n:"WhaleRyder",cn:"",s:"Travel",d:"Tokenized hotel booking platform for community travel, with a trading system to bid for luxury hotel rooms and balance occupancy across seasons.",u:"https://whaleryder.com/",l:"whaleryder.png"},
  {n:"PMAOS",cn:"",s:"AI",d:"Automated embedded-software factory and operating system. Its ZNN OS runs hundreds of kilobyte-scale AI micro-models, bringing AI to low-cost phones and small robots.",f:"Featured in IEEE Spectrum, Dec 2026",u:"https://pmaos.com/",x:"https://spectrum.ieee.org/tiny-ai-models-china-startup",xl:"Read in IEEE Spectrum"}
 ];
 const sects=["All","AI","Software","Consumer","Travel"];
@@ -367,7 +372,7 @@ function draw(){
  chips.innerHTML=sects.map(s=>`<button class="chip" data-s="${s}" aria-pressed="${s===cur}">${s==="AI"?"AI & deep tech":s==="Travel"?"Travel tech":s}</button>`).join('');
  grid.innerHTML=cos.filter(c=>cur==="All"||c.s===cur).map(c=>{
   const host=c.u?c.u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/.*$/,''):'';
-  return `<article class="co"><div class="top"><div class="mono" style="background:${C[c.s]}">${esc(c.n[0])}</div><div><h3>${esc(c.n)}</h3>${c.cn?`<div class="cn zh">${esc(c.cn)}</div>`:''}</div></div>
+  return `<article class="co"><div class="logo">${c.l?`<img src="logos/${esc(c.l)}" alt="${esc(c.n)} logo" loading="lazy">`:`<span class="wm" style="color:${C[c.s]}">${esc(c.w||c.n)}</span>`}</div><div class="top"><div><h3>${esc(c.n)}</h3>${c.cn?`<div class="cn zh">${esc(c.cn)}</div>`:''}</div></div>
   <span class="sec">${c.s==="AI"?"AI & deep tech":c.s==="Travel"?"Travel tech":c.s}</span><p>${esc(c.d)}</p>${c.f?`<div class="fact">${esc(c.f)}</div>`:''}
   <div class="links">${c.u?`<a class="go" href="${esc(c.u)}" target="_blank" rel="noopener">${esc(host)} ↗</a>`:`<span class="soon">Website coming soon</span>`}${c.x?`<a class="go" href="${esc(c.x)}" target="_blank" rel="noopener">${esc(c.xl)} ↗</a>`:''}</div></article>`}).join('');
 }
