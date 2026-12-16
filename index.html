@@ -8,7 +8,7 @@
 <meta name="description" content="GoldX Partnership — venture capital in AI, software and consumer brands, headquartered in Singapore.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;700&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Montserrat:wght@400;700&family=Manrope:wght@400;500;700&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;
 --teal:#0c3c3e;--teal2:#0f4d4f;--deep:#082a2c;--gold:#d4a62a;--gold2:#f0cf6a;--coral:#e8634a;
@@ -25,8 +25,10 @@ a{color:inherit}
 /* nav */
 header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(8px);color:#f4ecd8;border-bottom:1px solid #d4a62a33}
 header .wrap{display:flex;align-items:center;gap:20px;height:64px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Marcellus,serif;font-size:20px;letter-spacing:.04em}
-.brand b{color:var(--gold2);font-weight:400}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{height:27px;width:auto}
+.brand .wm2{font-family:Montserrat,sans-serif;font-weight:400;font-size:19px;letter-spacing:.08em;color:#c9a227}
+.brand .wm2 b{font-weight:700}
 nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto}
 nav a{text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px;white-space:nowrap;color:#e9e1cc}
 nav a:hover,nav a:focus-visible{background:#ffffff14;color:var(--gold2);outline:none}
@@ -153,8 +155,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-bet
 <header>
  <div class="wrap">
   <a class="brand" href="#top" aria-label="GoldX home">
-   <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0cf6a"/><stop offset="1" stop-color="#b8860b"/></linearGradient></defs><path d="M12 12 L52 52 M52 12 L12 52" stroke="url(#gx)" stroke-width="8" stroke-linecap="round"/><rect x="26" y="26" width="12" height="12" transform="rotate(45 32 32)" fill="#f0cf6a"/></svg>
-   <span>GOLD <b>X</b></span>
+   <img src="logos/goldx-mark.png" alt="" width="34" height="27"><span class="wm2">GOLD <b>X</b></span>
   </a>
   <nav aria-label="Main">
    <a href="#about">About</a><a href="#focus">Focus</a><a href="#portfolio">Portfolio</a><a href="#team">Partners</a><a class="cta" href="#contact">Contact</a>
