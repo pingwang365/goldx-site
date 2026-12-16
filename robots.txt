@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /preview-light/
+Sitemap: https://goldxsg.com/sitemap.xml
