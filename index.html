@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoldX Partnership Singapore</title>
+<meta name="claude:search" content="Website for GoldX Partnership, a Singapore-based venture fund investing in AI, software and consumer brands across Southeast Asia, China and North America. Visitors browse the fund platforms, the partners and a filterable portfolio with links to each company. Deep peacock-teal and gold design with Peranakan tile patterns, lotus mandala and arch shapes.">
+<meta name="description" content="GoldX Partnership — venture capital in AI, software and consumer brands, headquartered in Singapore.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Manrope:wght@400;500;700&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--teal:#0c3c3e;--teal2:#0f4d4f;--deep:#082a2c;--gold:#d4a62a;--gold2:#f0cf6a;--coral:#e8634a;
+--bg:light-dark(#fbf8f1,#0a2224);--card:light-dark(#ffffff,#103436);--ink:light-dark(#14201f,#f1ece0);--mute:light-dark(#4d5a58,#b7c2bd);--line:light-dark(#e6dcc6,#1f4a4b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,"Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Marcellus,"Noto Sans SC",serif;font-weight:400;line-height:1.08;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}
+a{color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.zh{font-family:"Noto Sans SC",sans-serif}
+/* nav */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--deep) 92%,transparent);backdrop-filter:blur(8px);color:#f4ecd8;border-bottom:1px solid #d4a62a33}
+header .wrap{display:flex;align-items:center;gap:20px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Marcellus,serif;font-size:20px;letter-spacing:.04em}
+.brand b{color:var(--gold2);font-weight:400}
+nav{margin-left:auto;display:flex;gap:4px;overflow-x:auto}
+nav a{text-decoration:none;padding:10px 12px;border-radius:999px;font-size:15px;white-space:nowrap;color:#e9e1cc}
+nav a:hover,nav a:focus-visible{background:#ffffff14;color:var(--gold2);outline:none}
+@media(max-width:760px){nav a:not(.cta){display:none}}
+nav a.cta{border:1px solid var(--gold);color:var(--gold2)}
+/* hero */
+.hero{position:relative;background:var(--teal);color:#f6efdc;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(#5fd4d01a 1px,transparent 1px),linear-gradient(90deg,#5fd4d01a 1px,transparent 1px);background-size:48px 48px;-webkit-mask-image:radial-gradient(ellipse at 75% 45%,#000 0,transparent 70%);mask-image:radial-gradient(ellipse at 75% 45%,#000 0,transparent 70%)}
+.hero .wrap{z-index:1}
+.hero::before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cg fill='none' stroke='%23d4a62a' stroke-opacity='.13' stroke-width='1.2'%3E%3Cpath d='M40 4 Q52 28 76 40 Q52 52 40 76 Q28 52 4 40 Q28 28 40 4Z'/%3E%3Ccircle cx='40' cy='40' r='8'/%3E%3Ccircle cx='0' cy='0' r='12'/%3E%3Ccircle cx='80' cy='0' r='12'/%3E%3Ccircle cx='0' cy='80' r='12'/%3E%3Ccircle cx='80' cy='80' r='12'/%3E%3C/g%3E%3C/svg%3E")}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center;min-height:min(86vh,760px);padding-block:56px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr);min-height:0}}
+.kicker{display:inline-flex;align-items:center;gap:10px;color:var(--gold2);font-size:15px;margin-bottom:18px}
+.kicker::before{content:"";width:28px;height:1px;background:var(--gold)}
+.hero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.04}
+.hero h1 em{font-style:normal;color:var(--gold2)}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:#d9e1da;max-width:34em;margin:22px 0 30px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:700;font-size:15px}
+.btn.gold{background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1c1606}
+.btn.line{border:1px solid #f0cf6a88;color:#f6efdc}
+.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:40px;max-width:520px}
+.stats div{border-top:1px solid #d4a62a66;padding-top:10px}
+.stats b{display:block;font-family:Marcellus,serif;font-weight:400;font-size:clamp(28px,3.4vw,40px);color:var(--gold2);line-height:1.1}
+.stats span{font-size:14px;color:#c5d0ca}
+.art{width:100%;max-width:560px;justify-self:center;aspect-ratio:1/1.08}
+.art svg{width:100%;height:100%;display:block}
+@media(prefers-reduced-motion:no-preference){.spin{transform-origin:280px 250px;animation:spin 120s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}}
+/* border strip */
+.strip{height:22px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='22'%3E%3Crect width='44' height='22' fill='%23082a2c'/%3E%3Cpath d='M0 22 Q11 0 22 22 Q33 0 44 22' fill='%23d4a62a'/%3E%3Ccircle cx='22' cy='15' r='3' fill='%23e8634a'/%3E%3C/svg%3E") repeat-x}
+section{padding:clamp(64px,9vw,110px) 0}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:40px}
+.head p{max-width:36em;color:var(--mute);margin:0}
+.eyebrow{color:var(--coral);font-weight:700;font-size:15px;margin-bottom:10px}
+/* funds */
+.funds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+@media(max-width:980px){.funds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.funds{grid-template-columns:minmax(0,1fr)}}
+.fund{background:var(--card);border:1px solid var(--line);border-radius:140px 140px 18px 18px;padding:46px 24px 26px;text-align:center;position:relative}
+.fund.main{background:var(--teal);color:#f6efdc;border-color:var(--gold)}
+.fund .ico{width:54px;height:54px;margin:0 auto 14px}
+.fund h3{font-size:22px;margin-bottom:4px}
+.fund .tag{font-size:14px;color:var(--coral);font-weight:700;margin-bottom:12px}
+.fund.main .tag{color:var(--gold2)}
+.fund p{font-size:15px;margin:0;color:inherit;opacity:.85}
+.note{margin-top:26px;text-align:center;color:var(--mute);font-size:15px}
+/* focus */
+.focus{background:var(--deep);color:#efe8d6}
+.focus .head p{color:#b9c6c0}
+.pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;background:#d4a62a40;border:1px solid #d4a62a40;border-radius:18px;overflow:hidden}
+@media(max-width:820px){.pillars{grid-template-columns:minmax(0,1fr)}}
+.pillars>div{background:var(--deep);padding:34px 28px}
+.pillars svg{width:46px;height:46px;margin-bottom:16px}
+.pillars h3{font-size:24px;color:var(--gold2);margin-bottom:8px}
+.pillars p{margin:0;color:#c8d3cd}
+.regions{margin-top:48px;display:grid;gap:12px}
+.reg{display:grid;grid-template-columns:170px minmax(0,1fr) minmax(0,1.3fr);gap:16px;align-items:center;padding:16px 0;border-bottom:1px solid #ffffff1c}
+@media(max-width:700px){.reg{grid-template-columns:minmax(0,1fr)}}
+.reg b{font-family:Marcellus,serif;font-weight:400;font-size:22px;color:#fff}
+.reg span{color:var(--gold2)}
+.reg i{font-style:normal;color:#c8d3cd}
+/* portfolio */
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.chip{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:500 15px Manrope,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--teal);color:#f6efdc;border-color:var(--teal)}
+.chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:18px}
+.co{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .2s,box-shadow .2s}
+.co:hover{transform:translateY(-3px);box-shadow:0 14px 30px -18px #0c3c3e88}
+.co .top{display:flex;gap:14px;align-items:center;margin-bottom:12px}
+.mono{flex:none;width:52px;height:58px;border-radius:26px 26px 8px 8px;display:grid;place-items:center;font-family:Marcellus,serif;font-size:22px;color:#fff}
+.co h3{font-size:20px}
+.co .cn{font-size:14px;color:var(--mute)}
+.co .sec{display:inline-block;font-size:13px;font-weight:700;color:var(--coral);margin-bottom:6px}
+.co p{margin:0 0 16px;font-size:15px;color:var(--mute);flex:1}
+.co .fact{font-size:14px;color:var(--ink);background:color-mix(in srgb,var(--gold) 16%,transparent);border-radius:8px;padding:6px 10px;margin-bottom:14px}
+.co a.go{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:15px;text-decoration:none;color:var(--teal2);min-height:44px}
+:root[data-theme=dark] .co a.go{color:var(--gold2)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .co a.go{color:var(--gold2)}}
+.co a.go:hover{text-decoration:underline}
+.co .links{display:flex;flex-wrap:wrap;gap:0 18px}
+.co .soon{font-size:14px;color:var(--mute);min-height:44px;display:flex;align-items:center}
+.more{margin-top:24px;color:var(--mute);font-size:15px}
+/* team */
+.teamsec{background:color-mix(in srgb,var(--gold) 9%,var(--bg))}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+@media(max-width:860px){.team{grid-template-columns:minmax(0,1fr)}}
+.p{background:var(--card);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.p .ph{height:170px;background:var(--teal);display:grid;place-items:center;position:relative}
+.p .ph::before{content:"";position:absolute;inset:0;opacity:.5;background:inherit;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M20 2 Q26 14 38 20 Q26 26 20 38 Q14 26 2 20 Q14 14 20 2Z' fill='none' stroke='%23d4a62a' stroke-opacity='.35'/%3E%3C/svg%3E")}
+.p .av{position:relative;width:104px;height:116px;border-radius:52px 52px 14px 14px;background:linear-gradient(160deg,var(--gold2),var(--gold));display:grid;place-items:center;font-family:"Noto Sans SC",sans-serif;font-size:38px;color:#2a1f05;border:3px solid #f6efdc}
+.p .bd{padding:22px 24px 26px}
+.p h3{font-size:26px}
+.p .en{color:var(--coral);font-weight:700;font-size:15px;margin:2px 0 12px}
+.p ul{margin:0;padding-left:18px;color:var(--mute);font-size:15px}
+.p a.li{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font-weight:700;color:var(--coral);text-decoration:none}
+.p .tbd{color:var(--mute);font-size:15px;margin:0}
+.advisors{margin-top:30px;color:var(--mute);font-size:15px}
+/* edge */
+.edge{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+@media(max-width:820px){.edge{grid-template-columns:minmax(0,1fr)}}
+.edge div{border-left:3px solid var(--gold);padding:4px 0 4px 20px}
+.edge h3{font-size:22px;margin-bottom:6px}
+.edge p{margin:0;color:var(--mute)}
+/* contact */
+.contact{background:var(--teal);color:#f6efdc;position:relative;overflow:hidden}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:820px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+.contact h2{color:#fff}
+.contact p{color:#cfd9d3}
+.cl{display:grid;gap:14px;background:#ffffff0d;border:1px solid #d4a62a55;border-radius:20px;padding:26px}
+.cl div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:10px;align-items:baseline}
+.cl span{color:var(--gold2);font-size:14px}
+.cl b{font-weight:500;overflow-wrap:anywhere}
+footer{background:var(--deep);color:#9fb0aa;font-size:14px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="GoldX home">
+   <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><defs><linearGradient id="gx" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0cf6a"/><stop offset="1" stop-color="#b8860b"/></linearGradient></defs><path d="M12 12 L52 52 M52 12 L12 52" stroke="url(#gx)" stroke-width="8" stroke-linecap="round"/><rect x="26" y="26" width="12" height="12" transform="rotate(45 32 32)" fill="#f0cf6a"/></svg>
+   <span>GOLD <b>X</b></span>
+  </a>
+  <nav aria-label="Main">
+   <a href="#about">About</a><a href="#focus">Focus</a><a href="#portfolio">Portfolio</a><a href="#team">Partners</a><a class="cta" href="#contact">Contact</a>
+  </nav>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding:0">
+ <div class="wrap">
+  <div>
+   <div class="kicker">GoldX Partnership · Tech venture from Singapore</div>
+   <h1>Venture capital for <em>AI, software</em> and the next generation of consumer brands</h1>
+   <p class="lead">From Singapore, we back founders across Southeast Asia, China and North America, and help them grow through supply-chain discovery, distribution channels and cross-border networks.</p>
+   <div class="btns"><a class="btn gold" href="#portfolio">View portfolio</a><a class="btn line" href="#contact">Talk to us</a></div>
+   <div class="stats">
+    <div><b>30</b><span>companies backed</span></div>
+    <div><b>$150M</b><span>invested over a decade</span></div>
+    <div><b>4</b><span>fund platforms</span></div>
+   </div>
+  </div>
+  <div class="art" aria-hidden="true">
+   <svg viewBox="0 0 560 600">
+    <defs>
+     <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0cf6a"/><stop offset="1" stop-color="#b8860b"/></linearGradient>
+     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8634a"/><stop offset=".55" stop-color="#f0a85a"/><stop offset="1" stop-color="#f6d79a"/></linearGradient>
+     <clipPath id="arch"><path d="M80 580 V250 Q80 60 280 40 Q480 60 480 250 V580Z"/></clipPath>
+    </defs>
+    <g class="spin" opacity=".55" fill="none" stroke="#d4a62a" stroke-width="1.3">
+     <circle cx="280" cy="250" r="240" stroke-dasharray="2 8"/>
+     <g id="pet"><path d="M280 20 Q300 70 280 110 Q260 70 280 20Z"/></g>
+     <use href="#pet" transform="rotate(30 280 250)"/><use href="#pet" transform="rotate(60 280 250)"/><use href="#pet" transform="rotate(90 280 250)"/><use href="#pet" transform="rotate(120 280 250)"/><use href="#pet" transform="rotate(150 280 250)"/><use href="#pet" transform="rotate(180 280 250)"/><use href="#pet" transform="rotate(210 280 250)"/><use href="#pet" transform="rotate(240 280 250)"/><use href="#pet" transform="rotate(270 280 250)"/><use href="#pet" transform="rotate(300 280 250)"/><use href="#pet" transform="rotate(330 280 250)"/>
+    </g>
+    <g clip-path="url(#arch)">
+     <rect width="560" height="600" fill="url(#sky)"/>
+     <circle cx="330" cy="230" r="62" fill="#fff3d0" opacity=".9"/>
+     <!-- skyline -->
+     <g fill="#0f4d4f">
+      <rect x="80" y="360" width="40" height="240"/><rect x="124" y="320" width="34" height="280"/><rect x="162" y="380" width="30" height="220"/>
+      <rect x="370" y="330" width="38" height="270"/><rect x="412" y="300" width="30" height="300"/><rect x="446" y="370" width="40" height="230"/>
+     </g>
+     <!-- three towers + skypark -->
+     <g fill="#0c3c3e">
+      <path d="M214 600 L220 300 L250 300 L248 600Z"/><path d="M262 600 L266 290 L296 290 L298 600Z"/><path d="M310 600 L312 300 L342 300 L348 600Z"/>
+      <path d="M204 286 Q280 270 360 284 L360 298 L204 300Z"/>
+     </g>
+     <!-- supertrees -->
+     <g fill="#082a2c">
+      <path d="M150 600 L156 470 L132 450 Q160 440 186 450 L162 470 L168 600Z"/>
+      <path d="M392 600 L398 490 L376 472 Q402 462 426 472 L406 490 L410 600Z"/>
+     </g>
+     <!-- data network -->
+     <g stroke="#0c3c3e" stroke-opacity=".55" stroke-width="1.5" fill="none"><path d="M100 150 H170 L200 120 H260"/><path d="M460 170 H400 L370 140 H330"/><path d="M120 200 H180 L210 230"/><path d="M450 120 H410"/></g>
+     <g fill="#0c3c3e"><circle cx="100" cy="150" r="4"/><circle cx="260" cy="120" r="4"/><circle cx="460" cy="170" r="4"/><circle cx="330" cy="140" r="4"/><circle cx="120" cy="200" r="3"/><circle cx="210" cy="230" r="3"/><circle cx="450" cy="120" r="3"/><circle cx="410" cy="120" r="3"/></g>
+     <g fill="#5fd4d0"><rect x="226" y="320" width="6" height="6"/><rect x="236" y="360" width="6" height="6"/><rect x="274" y="340" width="6" height="6"/><rect x="284" y="400" width="6" height="6"/><rect x="322" y="330" width="6" height="6"/><rect x="330" y="380" width="6" height="6"/><rect x="134" y="350" width="5" height="5"/><rect x="420" y="330" width="5" height="5"/><rect x="380" y="370" width="5" height="5"/></g>
+     <!-- water + lotus -->
+     <rect y="520" width="560" height="80" fill="#082a2c"/>
+     <g stroke="#d4a62a" stroke-opacity=".5" fill="none"><path d="M90 540 H200 M250 556 H330 M360 542 H470"/></g>
+     <g transform="translate(280 540)" fill="url(#g1)">
+      <path d="M0 -46 Q16 -20 0 0 Q-16 -20 0 -46Z"/>
+      <path d="M0 0 Q-10 -30 -34 -36 Q-30 -10 0 0Z"/><path d="M0 0 Q10 -30 34 -36 Q30 -10 0 0Z"/>
+      <path d="M0 0 Q-30 -12 -54 -12 Q-36 6 0 0Z"/><path d="M0 0 Q30 -12 54 -12 Q36 6 0 0Z"/>
+     </g>
+    </g>
+    <path d="M80 580 V250 Q80 60 280 40 Q480 60 480 250 V580" fill="none" stroke="url(#g1)" stroke-width="6"/>
+    <path d="M64 590 V250 Q64 44 280 22 Q496 44 496 250 V590" fill="none" stroke="#d4a62a" stroke-opacity=".5" stroke-width="1.5"/>
+    <g fill="#d4a62a"><circle cx="280" cy="22" r="6"/><circle cx="64" cy="590" r="5"/><circle cx="496" cy="590" r="5"/></g>
+   </svg>
+  </div>
+ </div>
+</section>
+<div class="strip" role="presentation"></div>
+
+<section id="about">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="eyebrow">The GoldX Partnership</div><h2>Four fund platforms, one partnership</h2></div>
+   <p>GoldX Singapore Fund leads the partnership alongside our China funds and North American SPVs, giving founders one team that can open doors in three of the world's most dynamic markets.</p>
+  </div>
+  <div class="funds" id="funds"></div>
+  <p class="note">Our edge: deep understanding of supply-chain discovery and connection, distributor channel development, and hands-on empowerment of our companies.</p>
+ </div>
+</section>
+
+<section class="focus" id="focus">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="eyebrow" style="color:var(--gold2)">Where we invest</div><h2>Three themes, three regions</h2></div>
+   <p>We look for companies that turn technology into real business loops: AI that learns from live scenarios, software that connects value chains, and brands built for a new generation of consumers.</p>
+  </div>
+  <div class="pillars">
+   <div>
+    <svg viewBox="0 0 48 48" fill="none" stroke="#f0cf6a" stroke-width="2"><circle cx="24" cy="24" r="6"/><circle cx="8" cy="10" r="4"/><circle cx="40" cy="10" r="4"/><circle cx="8" cy="38" r="4"/><circle cx="40" cy="38" r="4"/><path d="M11 13l8 7M37 13l-8 7M11 35l8-7M37 35l-8-7"/></svg>
+    <h3>AI networks</h3><p>Closed loops between understanding and doing, from robotics to scenario-built applications, where AI competes on real-world data.</p>
+   </div>
+   <div>
+    <svg viewBox="0 0 48 48" fill="none" stroke="#f0cf6a" stroke-width="2"><rect x="6" y="8" width="36" height="26" rx="3"/><path d="M16 42h16M24 34v8M14 18l-4 4 4 4M34 18l4 4-4 4M27 15l-6 14"/></svg>
+    <h3>Software</h3><p>Native-architecture software that connects the value chain: enterprise SaaS, embedded systems and blockchain-based payments.</p>
+   </div>
+   <div>
+    <svg viewBox="0 0 48 48" fill="none" stroke="#f0cf6a" stroke-width="2"><path d="M10 16h28l-3 26H13z"/><path d="M18 16v-4a6 6 0 0 1 12 0v4"/><path d="M24 24 Q28 30 24 36 Q20 30 24 24z"/></svg>
+    <h3>Consumer brands</h3><p>Next-generation products, brands and applications, including culture IP, brand upgrades and consolidation.</p>
+   </div>
+  </div>
+  <div class="regions" id="regions"></div>
+ </div>
+</section>
+
+<section id="portfolio">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="eyebrow">Portfolio</div><h2>Companies we back</h2></div>
+   <p>A selection from our 30 investments. Select a company's link to visit its website.</p>
+  </div>
+  <div class="chips" role="group" aria-label="Filter by sector" id="chips"></div>
+  <div class="grid" id="grid"></div>
+  <p class="more">Portfolio shown is a selection across GoldX Partnership funds and partner vehicles.</p>
+ </div>
+</section>
+
+<section class="teamsec" id="team">
+ <div class="wrap">
+  <div class="head">
+   <div><div class="eyebrow">Partners</div><h2>The people behind GoldX</h2></div>
+   <p>Decades of combined venture experience across software, consumer brands and digital assets, with a record of IPOs in Hong Kong, Mainland China and the US.</p>
+  </div>
+  <div class="team">
+   <article class="p">
+    <div class="ph"><div class="av">王</div></div>
+    <div class="bd"><h3 class="zh">王平</h3><div class="en">Ping Wang · Founding Partner</div>
+     <ul><li>15+ years in venture investment</li><li>Former Partner, KIP</li><li>20+ deals, 5+ IPOs</li><li>Software, consumer brands, online ecosystems</li><li>Investor and Interim CEO, PMAOS</li></ul>
+     <a class="li" href="https://www.linkedin.com/in/pingwang365/" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+   </article>
+   <article class="p">
+    <div class="ph"><div class="av">章</div></div>
+    <div class="bd"><h3 class="zh">章国香</h3><div class="en">Amy Zhang · Founding Partner</div><p class="tbd">Biography coming soon.</p></div>
+   </article>
+   <article class="p">
+    <div class="ph"><div class="av">方</div></div>
+    <div class="bd"><h3 class="zh">方正</h3><div class="en">Fang Zheng · Founding Partner</div><p class="tbd">Biography coming soon.</p></div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section>
+ <div class="wrap">
+  <div class="head"><div><div class="eyebrow">How we help</div><h2>More than capital</h2></div></div>
+  <div class="edge">
+   <div><h3>Supply-chain discovery</h3><p>We connect founders with manufacturing and sourcing partners built on China's engineering scale and speed of iteration.</p></div>
+   <div><h3>Distribution channels</h3><p>From 1.5 million grocery outlets to regional travel networks, we help companies reach customers faster.</p></div>
+   <div><h3>Cross-border reach</h3><p>A Singapore base, China funds and North American SPVs let our companies expand across regions with one partner.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contact">
+ <div class="wrap">
+  <div>
+   <div class="eyebrow" style="color:var(--gold2)">Connect with us</div>
+   <h2>Building something in AI, software or consumer?</h2>
+   <p>Founders, co-investors and limited partners are welcome to reach out on LinkedIn. Find success, together.</p>
+  </div>
+  <div class="cl">
+   <div><span>LinkedIn</span><b><a href="https://www.linkedin.com/in/pingwang365/" target="_blank" rel="noopener">linkedin.com/in/pingwang365</a></b></div>
+   <div><span>Office</span><b>Singapore</b></div>
+   <div><span>Web</span><b>goldxsg.com</b></div>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <span>© 2026 GoldX Partnership. All rights reserved.</span>
+  <span>This website is for information only and is not an offer to sell or a solicitation to buy any security or fund interest.</span>
+ </div>
+</footer>
+
+<script>
+{
+const funds=[
+ {n:"GoldX Singapore Fund",t:"Flagship · Singapore",d:"AI in robotics, blockchain in payments, and consumer brand upgrades.",m:1},
+ {n:"Tsingjue China Fund",t:"10+ deals closed",d:"Enterprise software, de novo minimally invasive surgery, and power-efficient chips."},
+ {n:"Hongyao China Fund",t:"3 funds closed",d:"Software embedded in hardware, consumer brand M&A, and social community growth."},
+ {n:"Jingyao SPV Fund",t:"7+ deals closed",d:"Four SPVs focused on the North American region."}
+];
+const ico='<svg class="ico" viewBox="0 0 54 54" fill="none" stroke="#d4a62a" stroke-width="1.6"><path d="M27 4 Q35 19 50 27 Q35 35 27 50 Q19 35 4 27 Q19 19 27 4Z"/><circle cx="27" cy="27" r="7" fill="#d4a62a" fill-opacity=".25"/></svg>';
+document.getElementById('funds').innerHTML=funds.map(f=>`<div class="fund${f.m?' main':''}">${ico}<h3>${f.n}</h3><div class="tag">${f.t}</div><p>${f.d}</p></div>`).join('');
+
+const regions=[["North America","Technical innovation","Fundamental infrastructure and Web3 protocols"],["Southeast Asia","High-growth markets","Consumer AI apps and evolving traffic patterns"],["China","Engineering prowess","Supply-chain scale and rapid iteration"]];
+document.getElementById('regions').innerHTML=regions.map(r=>`<div class="reg"><b>${r[0]}</b><span>${r[1]}</span><i>${r[2]}</i></div>`).join('');
+
+const C={AI:"#0f4d4f",Software:"#1f6f8b",Consumer:"#c2553f",Travel:"#b8860b"};
+const cos=[
+ {n:"Fangcang · Titan Cloud",cn:"天下房仓 / 泰坦云",s:"Travel",d:"B2B hotel supply-chain and corporate travel platform, integrated with the IT systems of leading enterprises such as State Grid, Alibaba, TikTok and China Telecom.",f:"Revenue: RMB billion-scale",u:"http://www.fangcang.com/"},
+ {n:"HappyEasyGo",cn:"印鹰科技",s:"Travel",d:"Budget online travel agency for flights and hotels in South Asia, and a top distributor for AirAsia, now expanding into the Middle East.",f:"Revenue: US$100M+ scale",u:"https://www.happyeasygo.com/"},
+ {n:"JiaHe Info",cn:"珈和科技",s:"AI",d:"Satellite remote sensing and AI models that monitor and forecast crop growth on farmland anywhere on Earth.",f:"Revenue: RMB 100M+ scale, profitable",u:"https://www.jhsaas.cn/"},
+ {n:"Kings 3D",cn:"金石三维",s:"AI",d:"Full-range additive manufacturing provider: SLA, SLM, SLS and FDM printers, materials, software and printing services. Founded in Shenzhen in 2015.",u:"https://www.kings3d.com/"},
+ {n:"Ambiq Micro",cn:"",s:"AI",d:"Ultra-low-power semiconductors for battery-powered edge AI, built on its SPOT platform. Listed on the NYSE.",f:"NYSE: AMBQ",u:"https://ambiq.com/"},
+ {n:"Weimob",cn:"微盟",s:"Software",d:"SaaS and precision marketing for about 2 million SMEs in China, helping merchants see immediate results from advertising.",f:"HKEX: 2013",u:"https://group.weimob.com/en/about"},
+ {n:"Veem",cn:"",s:"Software",d:"Global payments network that lets small businesses send and receive cross-border payments without the cost and delay of wires.",u:"https://www.veem.com/"},
+ {n:"Fabao",cn:"法保网",s:"Software",d:"Online legal services platform offering lawyer Q&A and outsourced corporate legal counsel for SMEs.",u:"https://www.fabao.law/"},
+ {n:"Yuki",cn:"闳之美",s:"Consumer",d:"Culture-IP and pop-IP consumer products for the young generation: licensing, co-branding and design, sold through a network of 1.5 million grocery shops.",f:"Revenue: RMB billion-scale",u:""},
+ {n:"WhaleRyder",cn:"",s:"Travel",d:"Tokenized hotel booking platform for community travel, with a trading system to bid for luxury hotel rooms and balance occupancy across seasons.",u:"https://whaleryder.com/"},
+ {n:"PMAOS",cn:"",s:"AI",d:"Automated embedded-software factory and operating system. Its ZNN OS runs hundreds of kilobyte-scale AI micro-models, bringing AI to low-cost phones and small robots.",f:"Featured in IEEE Spectrum, Dec 2026",u:"https://pmaos.com/",x:"https://spectrum.ieee.org/tiny-ai-models-china-startup",xl:"Read in IEEE Spectrum"}
+];
+const sects=["All","AI","Software","Consumer","Travel"];
+const chips=document.getElementById('chips'),grid=document.getElementById('grid');
+let cur="All";
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+function draw(){
+ chips.innerHTML=sects.map(s=>`<button class="chip" data-s="${s}" aria-pressed="${s===cur}">${s==="AI"?"AI & deep tech":s==="Travel"?"Travel tech":s}</button>`).join('');
+ grid.innerHTML=cos.filter(c=>cur==="All"||c.s===cur).map(c=>{
+  const host=c.u?c.u.replace(/^https?:\/\/(www\.)?/,'').replace(/\/.*$/,''):'';
+  return `<article class="co"><div class="top"><div class="mono" style="background:${C[c.s]}">${esc(c.n[0])}</div><div><h3>${esc(c.n)}</h3>${c.cn?`<div class="cn zh">${esc(c.cn)}</div>`:''}</div></div>
+  <span class="sec">${c.s==="AI"?"AI & deep tech":c.s==="Travel"?"Travel tech":c.s}</span><p>${esc(c.d)}</p>${c.f?`<div class="fact">${esc(c.f)}</div>`:''}
+  <div class="links">${c.u?`<a class="go" href="${esc(c.u)}" target="_blank" rel="noopener">${esc(host)} ↗</a>`:`<span class="soon">Website coming soon</span>`}${c.x?`<a class="go" href="${esc(c.x)}" target="_blank" rel="noopener">${esc(c.xl)} ↗</a>`:''}</div></article>`}).join('');
+}
+chips.addEventListener('click',e=>{const b=e.target.closest('.chip');if(!b)return;cur=b.dataset.s;draw();chips.querySelector(`[data-s="${cur}"]`).focus()});
+draw();
+}
+</script>
+</body>
+</html>
